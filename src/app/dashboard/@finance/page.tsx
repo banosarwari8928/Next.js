@@ -2,7 +2,7 @@ import React from 'react'
 
 function page() {
   return (
-    <div>page Forgot-Password</div>
+    <div>finance page</div>
   )
 }
 
